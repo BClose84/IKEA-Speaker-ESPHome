@@ -62,7 +62,10 @@ Home Assistant integration.
 </p>
 ## 📚 Documentation
 
+## 📚 Documentation
+
 - [Hardware overview](hardware/README.md)
+- [Wiring and GPIO pinout](hardware/wiring.md)
 
 ---
 
