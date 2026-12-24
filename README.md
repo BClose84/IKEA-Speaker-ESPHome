@@ -62,7 +62,7 @@ Home Assistant integration.
 </p>
 ## 📚 Documentation
 
-*Hardware and software documentation in progress.*
+- [Hardware overview](hardware/README.md)
 
 ---
 
