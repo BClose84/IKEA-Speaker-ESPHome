@@ -50,8 +50,16 @@ Home Assistant integration.
 
 ## 📸 Gallery
 
-*Coming soon...*
-
+<p align="center">
+  <img src="images/Ikea_Nattbad.jpeg" width="400">
+</p>
+<p align="center">
+  <img src="images/PCB-Original.jpeg" width="48%">
+  <img src="images/ESP32-installation.jpeg" width="20%" >
+</p>
+<p align="center">
+  <img src="images/Dashboard.png" width="800">
+</p>
 ## 📚 Documentation
 
 *Hardware and software documentation in progress.*
