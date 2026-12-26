@@ -149,13 +149,20 @@ and 25 ms software debounce.
 
 ## Original LEDs
 
-| LED | ESP32-S3 |
-| :--- | :---: |
-| White | GPIO15 |
-| Red | GPIO16 |
+| LED | ESP32-S3 | Series resistor | PCB connection |
+| :--- | :---: | :---: | :--- |
+| White | GPIO15 | 1 kΩ | R11 right pad |
+| Red | GPIO16 | 1 kΩ | R10 right pad |
 
 - PWM frequency: 5 kHz
-- Original 1 kΩ resistors retained
+- Original SMD resistors R10 and R11 are removed.
+- Two new 1 kΩ series resistors are installed.
+
+Each GPIO is connected to the corresponding LED
+solder pad through a new 1 kΩ resistor.
+
+These resistors limit the LED current and protect
+the ESP32-S3 GPIO outputs.
 
 ## DS3231 real-time clock
 
@@ -216,8 +223,8 @@ between the ESP32-S3 and the original IKEA PCB.
 | GPIO12 | Rotary encoder switch | R38 |
 | GPIO13 | Front button | R52 |
 | GPIO14 | Rear Bluetooth button | R7 |
-| GPIO15 | White LED | R11 |
-| GPIO16 | Red LED | R10 |
+| GPIO15 | White LED (via 1 kΩ resistor) | R11 |
+| GPIO16 | Red LED (via 1 kΩ resistor) | R10 |
 | GND | Common ground | TP GND |
 
 ### Annotated PCB
