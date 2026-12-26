@@ -60,14 +60,12 @@ Home Assistant integration.
 <p align="center">
   <img src="images/Dashboard.png" width="800">
 </p>
-## 📚 Documentation
 
 ## 📚 Documentation
 
 - [Hardware overview](hardware/README.md)
-- [Wiring and GPIO pinout](hardware/wiring.md)
 - [Original PCB and reverse engineering](hardware/original-pcb.md)
-
+- [Wiring and GPIO pinout](hardware/wiring.md)
 ---
 
 <p align="center">
