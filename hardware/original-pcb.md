@@ -115,6 +115,7 @@ Eleven of the exposed solder pads are reused as connection points. Three additio
 - Avoid excessive heat when removing SMD components.
 - Ensure a common ground between the ESP32-S3 and the original PCB.
 - Verify the ESP32-S3 power supply and signal voltage levels before powering the modified board.
+- Install a new 1 kΩ series resistor between GPIO15 and the R11 solder pad, and between GPIO16 and the R10 solder pad.
 
 ### Related documentation
 
