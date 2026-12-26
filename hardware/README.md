@@ -26,6 +26,8 @@ and provide new smart speaker functionality.
 | :--- | :--- |
 | ESP32-S3-N16R8 | Main controller |
 | DS3231 | Real-time clock |
+| DC/DC converter (18V to 5V) | ESP32-S3 power supply |
+| 2 × 1 kΩ resistors | LED current limiting |
 | Connecting wires | PCB interfaces |
 
 ## System architecture
