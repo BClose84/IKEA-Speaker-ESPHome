@@ -66,6 +66,7 @@ Home Assistant integration.
 
 - [Hardware overview](hardware/README.md)
 - [Wiring and GPIO pinout](hardware/wiring.md)
+- [Original PCB and reverse engineering](hardware/original-pcb.md)
 
 ---
 
