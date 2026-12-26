@@ -14,13 +14,13 @@ The original IKEA NATTBAD speaker uses a custom PCB combining the Bluetooth cont
 
 ## Original PCB – Front side
 
-<img src="../images/original-pcb-front.jpg" width="650">
+<img src="../images/original-pcb-front.png" width="650">
 
 The front side contains the original user interface, including the rotary encoder, push button and status LED.
 
 ## Original PCB – Rear side
 
-<img src="../images/original-pcb-rear.jpg" width="900">
+<img src="../images/original-pcb-rear.png" width="900">
 
 The rear side contains the main electronic components, power management circuitry, Bluetooth antenna and audio amplifier.
 
