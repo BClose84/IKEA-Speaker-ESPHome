@@ -229,7 +229,7 @@ between the ESP32-S3 and the original IKEA PCB.
 
 ### Annotated PCB
 
-<img src="../images/original-pcb-rear-annotated.webp" width="1000">
+<img src="../images/original-pcb-rear-annoted.png" width="1000">
 
 The PCB component references indicate the solder pads
 to be used after removing the corresponding SMD
