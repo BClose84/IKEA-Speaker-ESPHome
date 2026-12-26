@@ -61,7 +61,7 @@ Eleven of the exposed solder pads are reused as connection points. Three additio
 
 ### Modification overview
 
-<img src="../images/original-pcb-rear-annotated.png" width="1000">
+<img src="../images/original-pcb-rear-annoted.png" width="1000">
 
 ### Annotation legend
 
